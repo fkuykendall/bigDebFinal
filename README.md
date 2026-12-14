@@ -2,7 +2,7 @@
 # [Big Deborah's Bakery] WordPress Site — Custom Child Theme & Plugin
 
 **Live Site:** `http://btcsoftware.pro/mkuykendall/bigDeborahsBakery/`  
-**Repository Contents:** `/bigDeborah`, `/bigdeborah-core`, `migration-log.md`
+**Repository Contents:** `/bigDeborah`, `/bigdeborah-core`, `migration-log.md`, `dry run.png`
 
 ## Overview
 This repository contains the custom WordPress development work created for **Big Deborah's Bakery**. Built locally using LocalWP and migrated to the live class server, the project includes a custom child theme for styling/layout control and a custom plugin for core functionality.
